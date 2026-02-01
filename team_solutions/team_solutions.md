@@ -44,3 +44,7 @@ Our project also includes a presentation to explain how the quantum visualizer w
 
 ## Animation Video
 https://drive.google.com/file/d/1dsfywm6VoCp8yZpP8P8lwQRNcT1muC6G/view
+
+## Presentation Slide 
+https://www.canva.com/design/DAHADN8g4NY/XYzDtfHPalMyD4U5YqFbOA/edit?utm_content=DAHADN8g4NY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
